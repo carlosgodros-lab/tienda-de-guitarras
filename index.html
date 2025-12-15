@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoundWood Guitars | Acústicas y Eléctricas</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #111;
+            color: #fff;
+        }
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1511379938547-c1f69419868d');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.3rem;
+            max-width: 700px;
+        }
+        .cta {
+            margin-top: 30px;
+            padding: 15px 35px;
+            background-color: #ff8c00;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 30px;
+        }
+        section {
+            padding: 80px 10%;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background-color: #1c1c1c;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: scale(1.05);
+        }
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        .card-content {
+            padding: 20px;
+        }
+        .price {
+            color: #ff8c00;
+            font-size: 1.3rem;
+            font-weight: bold;
+        }
+        .about {
+            background-color: #181818;
+            text-align: center;
+        }
+        footer {
+            background-color: #000;
+            text-align: center;
+            padding: 30px 10px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SoundWood Guitars</h1>
+    <p>Encuentra la guitarra que conecta con tu sonido, tu estilo y tu emoción. Acústicas y eléctricas de alta calidad.</p>
+    <a href="#productos" class="cta">Encuentra tu guitarra</a>
+</header>
+
+<section id="productos">
+    <div class="section-title">
+        <h2>Nuestras guitarras</h2>
+        <p>Seleccionadas para músicos que sienten la música.</p>
+    </div>
+    <div class="products">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1" alt="Guitarra acústica">
+            <div class="card-content">
+                <h3>Guitarra Acústica Pro</h3>
+                <p>Sonido cálido y natural, ideal para sesiones íntimas.</p>
+                <p class="price">$7,999 MXN</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.ecestaticos.com/kyD8gS8ZrWGvQQexa8E7SZUa8E0=/247x0:2222x1481/1200x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F6d5%2F674%2F3e0%2F6d56743e0ac009fb25aa08aa4b83d73c.jpg" alt="Guitarra eléctrica">
+            <div class="card-content">
+                <h3>Guitarra Eléctrica Rock</h3>
+                <p>Potencia, distorsión y presencia en el escenario.</p>
+                <p class="price">$9,999 MXN</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://paruno.com/cdn/shop/files/406384974_17949407147720655_75687871295157270_n.jpg?v=1748275823&width=1200" alt="Guitarra eléctrica premium">
+            <div class="card-content">
+                <h3>Guitarra Eléctrica Premium</h3>
+                <p>Para músicos que buscan expresión total.</p>
+                <p class="price">$14,999 MXN</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="about">
+    <div class="section-title">
+        <h2>¿Por qué elegir SoundWood?</h2>
+        <p>Cada guitarra cuenta una historia. Te ayudamos a encontrar la tuya.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 SoundWood Guitars | Todos los derechos reservados</p>
+    <p>Síguenos en redes sociales</p>
+</footer>
+
+</body>
+</html>
